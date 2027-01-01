@@ -502,5 +502,6 @@
     "skyblocker.config.dungeons.terminalHud.showTerminalStatus.@Tooltip": "Si está desactivada, solo se mostrarán las tareas incompletas.",
     "skyblocker.config.dungeons.terminals.blockIncorrectClicks": "Bloquear clics incorrectos",
     "skyblocker.config.dungeons.terminals.solveColor": "Resuelve Seleccionar Coloreado",
-    "skyblocker.config.dungeons.terminals.solveOrder": "Resuelve el clic en orden"
+    "skyblocker.config.dungeons.terminals.solveOrder": "Resuelve el clic en orden",
+    "skyblocker.config.chat.filter.hideRareCrops": "Ocultar mensajes de cultivos raros"
 }
